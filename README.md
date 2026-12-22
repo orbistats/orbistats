@@ -1,16 +1,39 @@
-## Hi there 👋
+Orbistats - Sports Data API for Developers and Sportsbooks
 
-<!--
-**orbistats/orbistats** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Orbistats provides live scores, odds, statistics and historical sports data across 13 sports.
 
-Here are some ideas to get you started:
+Data:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Live scores and match updates
+- Fixtures and results
+- Match statistics
+- Pre-match and in-play odds
+- Historical sports data
+
+Integration:
+
+- REST API
+- WebSocket
+- Webhooks
+
+Sports covered:
+
+Football, Cricket, Basketball, Tennis, Baseball, American Football, Ice Hockey, Volleyball, Handball, Golf, Horse Racing, Combat Sports and Esports.
+
+Who it is for:
+
+- Sportsbooks and trading teams
+- App and website developers
+- Sports media companies
+- Data and analytics teams
+
+Links:
+
+- Website: https://orbistats.com
+- Documentation: https://docs.orbistats.com
+- Quickstart: https://docs.orbistats.com/getting-started/quickstart.html
+- Pricing: https://orbistats.com/pricing.html
+- API Status: https://status.orbistats.com
+- Support: https://support.orbistats.com
+
+Contact: sales@orbistats.com
