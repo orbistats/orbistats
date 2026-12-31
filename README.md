@@ -1,39 +1,57 @@
-Orbistats - Sports Data API for Developers and Sportsbooks
+# Orbistats — Sports Data API for Developers, Sportsbooks & Data Platforms
 
-Orbistats provides live scores, odds, statistics and historical sports data across 13 sports.
+**Powering sports applications with reliable, real-time and historical sports data.**
 
-Data:
+Orbistats is a sports data API platform built for developers, sportsbooks, sports media companies and data-driven businesses. Access live scores, fixtures, match statistics, betting odds and historical sports data through a unified API infrastructure designed to simplify sports data integration.
 
-- Live scores and match updates
-- Fixtures and results
-- Match statistics
-- Pre-match and in-play odds
-- Historical sports data
+Whether you're building a live-score application, operating a sportsbook, developing trading tools or powering sports analytics platforms, Orbistats provides the data foundation to bring your products to life.
 
-Integration:
+## Sports Data Capabilities
 
-- REST API
-- WebSocket
-- Webhooks
+Access a broad range of structured sports data, including:
 
-Sports covered:
+- **Live Scores & Match Updates** — Follow ongoing matches with live score information and event updates.
+- **Fixtures & Results** — Retrieve upcoming schedules, completed matches and historical results.
+- **Match Statistics** — Access match-level statistics and performance data.
+- **Pre-Match & In-Play Odds** — Integrate betting odds for upcoming and live sporting events.
+- **Historical Sports Data** — Work with past matches and historical datasets for analysis, reporting and product development.
+
+## Integration & Connectivity
+
+Integrate sports data into your applications using developer-friendly interfaces:
+
+- **REST API** — Retrieve structured sports data through API endpoints.
+- **WebSocket** — Build real-time experiences with streaming data connectivity.
+- **Webhooks** — Connect event-driven workflows and receive updates through webhook integrations.
+
+## 13 Sports & Competition Categories
+
+Orbistats covers a diverse range of sports:
 
 Football, Cricket, Basketball, Tennis, Baseball, American Football, Ice Hockey, Volleyball, Handball, Golf, Horse Racing, Combat Sports and Esports.
 
-Who it is for:
+## Built for Sports-Focused Businesses
 
-- Sportsbooks and trading teams
-- App and website developers
-- Sports media companies
-- Data and analytics teams
+Orbistats is designed to support a variety of sports technology use cases:
 
-Links:
+- **Sportsbooks & Trading Teams** — Integrate sports information and odds into sportsbook and trading workflows.
+- **Developers & Engineering Teams** — Build sports applications without managing multiple disconnected data sources.
+- **Sports Media Companies** — Power live-score experiences, sports coverage and match-centred content.
+- **Data & Analytics Teams** — Use sports data for reporting, statistical analysis and historical research.
 
-- Website: https://orbistats.com
-- Documentation: https://docs.orbistats.com
-- Quickstart: https://docs.orbistats.com/getting-started/quickstart.html
-- Pricing: https://orbistats.com/pricing.html
-- API Status: https://status.orbistats.com
-- Support: https://support.orbistats.com
+## Start Building with Orbistats
 
-Contact: sales@orbistats.com
+Explore the platform, review the documentation and start integrating sports data into your application.
+
+- **Website:** https://orbistats.com
+- **API Documentation:** https://docs.orbistats.com
+- **Quickstart Guide:** https://docs.orbistats.com/getting-started/quickstart.html
+- **Pricing:** https://orbistats.com/pricing.html
+- **API Status:** https://status.orbistats.com
+- **Support:** https://support.orbistats.com
+
+**Sales & Business Enquiries:** sales@orbistats.com
+
+---
+
+**Orbistats — The Sports Data Infrastructure Behind Your Next Big Idea.**
